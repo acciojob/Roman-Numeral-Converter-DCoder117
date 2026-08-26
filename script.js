@@ -8,7 +8,7 @@ function convertToRoman(num) {
       5:['V', 5], 
       6:['I', 1]
     };
-	const result = "";
+	let result = "";
   //your code here
 	while(num >= 1000){
 		num -= 1000;
