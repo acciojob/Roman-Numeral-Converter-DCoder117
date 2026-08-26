@@ -14,27 +14,27 @@ function convertToRoman(num) {
 		num -= 1000;
 		result += "M"
 	}
-	while(n>=500){
+	while(num>=500){
 		result += "D";
 		num -= 500;
 	}
-	while(n>=100){
+	while(num>=100){
 		result += "C";
 		num -= 100;
 	}
-	while(n>=50){
+	while(num>=50){
 		result += "L";
 		num -= 50;
 	}
-	while(n>=10){
+	while(num>=10){
 		result += "X";
 		num -= 10;
 	}
-	while(n>=5){
+	while(num>=5){
 		result += "V";
 		num -= 5;
 	}
-	while(n>=1){
+	while(num>=1){
 		result += "I";
 		num -= 1;
 	}
